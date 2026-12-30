@@ -35,3 +35,4 @@ quince
 persimmon
 pomegranate
 avocado
+durian
