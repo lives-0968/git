@@ -47,3 +47,4 @@ gooseberry
 mulberry
 elderberry
 loganberry
+boysenberry
