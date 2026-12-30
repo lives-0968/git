@@ -32,3 +32,4 @@ mandarin
 pomelo
 nectarine
 quince
+persimmon
