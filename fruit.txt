@@ -46,3 +46,4 @@ cranberry
 gooseberry
 mulberry
 elderberry
+loganberry
