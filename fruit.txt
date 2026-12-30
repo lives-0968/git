@@ -18,3 +18,4 @@ apricot
 papaya
 guava
 lychee
+olive
