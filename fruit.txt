@@ -41,3 +41,4 @@ starfruit
 dragonfruit
 passionfruit
 clementine
+kumquat
