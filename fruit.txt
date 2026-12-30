@@ -21,3 +21,4 @@ lychee
 olive
 coconut
 pineapple
+strawberry
