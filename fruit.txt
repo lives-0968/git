@@ -33,3 +33,4 @@ pomelo
 nectarine
 quince
 persimmon
+pomegranate
