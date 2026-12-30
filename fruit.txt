@@ -40,3 +40,4 @@ jackfruit
 starfruit
 dragonfruit
 passionfruit
+clementine
