@@ -20,3 +20,4 @@ guava
 lychee
 olive
 coconut
+pineapple
