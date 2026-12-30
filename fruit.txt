@@ -16,3 +16,4 @@ fig
 date
 apricot
 papaya
+guava
