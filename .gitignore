@@ -1,1 +1,3 @@
 .workbuddy/
+.env
+node_modules/
