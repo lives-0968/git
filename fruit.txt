@@ -29,3 +29,4 @@ watermelon
 cantaloupe
 tangerine
 mandarin
+pomelo
