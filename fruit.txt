@@ -36,3 +36,4 @@ persimmon
 pomegranate
 avocado
 durian
+jackfruit
