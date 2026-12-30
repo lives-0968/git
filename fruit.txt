@@ -42,3 +42,4 @@ dragonfruit
 passionfruit
 clementine
 kumquat
+cranberry
