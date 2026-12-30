@@ -34,3 +34,4 @@ nectarine
 quince
 persimmon
 pomegranate
+avocado
